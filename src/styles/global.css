@@ -13,15 +13,18 @@
   --color-honey-light: #76ddf3;
   --color-honey-dark: #0f72b8;
   --color-honey-rgb: 33 193 233;
+  --color-honey-light-rgb: 118 221 243;
   --color-honey-dark-rgb: 15 114 184;
-  --color-brown: #0e102b;
-  --color-brown-800: #1f2d4d;
-  --color-brown-600: #37516b;
-  --color-brown-rgb: 14 16 43;
-  --color-muted: #4b5d75;
+  --color-brown: #0a0a0c;
+  --color-brown-800: #0a0a0c;
+  --color-brown-600: #383f44;
+  --color-brown-rgb: 10 10 12;
+  --color-brown-800-rgb: 10 10 12;
+  --color-brown-600-rgb: 56 63 68;
+  --color-muted: #616871;
   --color-sage: var(--color-honey-dark);
   --color-white: #ffffff;
-  --color-border: #b8d7ea;
+  --color-border: #dde1e4;
 
   /* Semantic */
   --bg: var(--color-cream);
