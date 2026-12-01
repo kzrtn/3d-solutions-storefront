@@ -3,10 +3,12 @@ import { defineConfig, fontProviders } from 'astro/config';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 
+import cloudflare from '@astrojs/cloudflare';
+
 // https://astro.build/config
 export default defineConfig({
   // Change this to your production domain — used for sitemap and social cards.
-  site: 'https://beehives-honeybee-apiary.netlify.app',
+  site: 'https://www.example.com',
 
   integrations: [mdx(), sitemap()],
 
@@ -37,4 +39,6 @@ export default defineConfig({
       fallbacks: ['system-ui', 'sans-serif'],
     },
   ],
+
+  adapter: cloudflare(),
 });
