@@ -4,7 +4,7 @@
  * Every page gets a 1200×630 card at /og/<page>.jpg, generated at build time:
  * the page title and description on the left, the page's photo on the right.
  * Fixed pages take their text and photo from `PAGES` in src/config.ts;
- * products and blog posts take theirs from their frontmatter.
+ * products take theirs from their frontmatter.
  */
 import type { ImageMetadata } from 'astro';
 import { readFile } from 'node:fs/promises';
@@ -13,7 +13,7 @@ import { dirname, join } from 'node:path';
 import satori from 'satori';
 import sharp from 'sharp';
 import { SITE, PAGES } from '../config';
-import { getPosts, getProducts, formatDate, formatPrice } from './utils';
+import { getProducts, formatPrice } from './utils';
 
 export const OG_WIDTH = 1200;
 export const OG_HEIGHT = 630;
@@ -56,16 +56,6 @@ export async function getOgCards(): Promise<Map<string, OgCard>> {
     });
   }
 
-  for (const { id, data } of await getPosts()) {
-    cards.set(`blog/${id}`, {
-      title: data.title,
-      description: data.description,
-      image: data.cover,
-      eyebrow: 'From the journal',
-      badge: formatDate(data.pubDate),
-    });
-  }
-
   return cards;
 }
 
@@ -74,7 +64,7 @@ export async function getOgCards(): Promise<Map<string, OgCard>> {
 // ---------------------------------------------------------------------------
 
 const COLORS = {
-  cream: '#fbffff',
+  cream: '#f8f8f8',
   honey: '#21c1e9',
   honeyDark: '#0f72b8',
   brown: '#0e102b',

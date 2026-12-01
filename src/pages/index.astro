@@ -4,11 +4,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import ProductCard from '../components/ProductCard.astro';
 import ReviewCard from '../components/ReviewCard.astro';
-import BlogCard from '../components/BlogCard.astro';
 import Stars from '../components/Stars.astro';
 import Icon from '../components/Icon.astro';
 import { SITE, CONTACT, PAGES } from '../config';
-import { getProducts, getPosts, getReviews, averageRating } from '../lib/utils';
+import { getProducts, getReviews, averageRating } from '../lib/utils';
 import heroImage from '../assets/images/home/3d-bed.png';
 import aboutImage from '../assets/images/home/beekeeper-frame.jpg';
 
@@ -16,7 +15,6 @@ const products = await getProducts();
 const featured = (products.filter((p) => p.data.featured).length ? products.filter((p) => p.data.featured) : products).slice(0, 4);
 const reviews = await getReviews();
 const avg = averageRating(reviews.map((r) => r.data.rating));
-const posts = (await getPosts()).slice(0, 3);
 
 const promises = [
   { icon: 'leaf', title: '100% raw & unheated', text: 'Never pasteurized or ultra-filtered, so the pollen and enzymes stay in.' },
@@ -62,7 +60,7 @@ const schema = {
         We offer quick turnarounds on high quality custom 3D printing services and products.
       </p>
       <div class="actions">
-        <a href="/products/" class="btn btn-primary">Shop our products <Icon name="arrow-right" size={18} /></a>
+        <a href="/products/" class="btn btn-primary">See What We Offer<Icon name="arrow-right" size={18} /></a>
         <a href="/our-company/" class="btn btn-light">Meet the team</a>
       </div>
       <a href="/reviews/" class="hero-rating">
@@ -156,27 +154,6 @@ const schema = {
       </div>
     </div>
   </section>
-
-  <!-- Blog -->
-  {
-    posts.length > 0 && (
-      <section class="section section-alt">
-        <div class="container">
-          <div class="split-heading">
-            <SectionHeading eyebrow="From the journal" title="Notes from the hive" align="left" />
-            <a href="/blog/" class="btn btn-outline btn-sm">
-              All articles <Icon name="arrow-right" size={16} />
-            </a>
-          </div>
-          <div class="post-grid">
-            {posts.map((post) => (
-              <BlogCard post={post} />
-            ))}
-          </div>
-        </div>
-      </section>
-    )
-  }
 
   <!-- CTA -->
   <section class="cta">

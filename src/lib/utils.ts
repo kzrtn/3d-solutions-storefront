@@ -21,12 +21,6 @@ export async function getProducts() {
   return products.sort((a, b) => a.data.order - b.data.order || a.data.name.localeCompare(b.data.name));
 }
 
-/** Published blog posts, newest first. Drafts are visible in dev only. */
-export async function getPosts() {
-  const posts = await getCollection('blog', ({ data }) => import.meta.env.DEV || !data.draft);
-  return posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
-}
-
 /** All reviews, newest first. */
 export async function getReviews() {
   const reviews = await getCollection('reviews');
@@ -38,8 +32,3 @@ export function averageRating(ratings: number[]) {
   return Math.round((ratings.reduce((sum, r) => sum + r, 0) / ratings.length) * 10) / 10;
 }
 
-/** Rough reading time for markdown bodies. */
-export function readingTime(body = '') {
-  const words = body.trim().split(/\s+/).length;
-  return Math.max(1, Math.round(words / 220));
-}

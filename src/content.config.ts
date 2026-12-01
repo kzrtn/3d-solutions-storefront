@@ -38,27 +38,6 @@ const products = defineCollection({
     }),
 });
 
-/** Blog — one folder per post, cover image colocated. */
-const blog = defineCollection({
-  loader: glob({
-    pattern: '*/index.{md,mdx}',
-    base: './src/content/blog',
-    generateId: ({ entry }) => entry.split('/')[0],
-  }),
-  schema: ({ image }) =>
-    z.object({
-      title: z.string(),
-      description: z.string(),
-      pubDate: z.coerce.date(),
-      updatedDate: z.coerce.date().optional(),
-      cover: image(),
-      coverAlt: z.string(),
-      author: z.string().default('The Beehives Team'),
-      tags: z.array(z.string()).default([]),
-      draft: z.boolean().default(false),
-    }),
-});
-
 /** Customer reviews — a single JSON file, easy to edit by hand. */
 const reviews = defineCollection({
   loader: file('src/content/reviews.json'),
@@ -73,4 +52,4 @@ const reviews = defineCollection({
   }),
 });
 
-export const collections = { products, blog, reviews };
+export const collections = { products, reviews };

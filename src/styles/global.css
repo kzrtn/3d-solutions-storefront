@@ -5,10 +5,10 @@
 
 :root {
   /* Palette */
-  --color-cream: #fbffff;
-  --color-cream-200: #e5f7fc;
-  --color-cream-300: #ccebf6;
-  --color-cream-rgb: 240 253 255;
+  --color-cream: #f8f8f8;
+  --color-cream-200: #f0f0f0;
+  --color-cream-300: #e5e5e5;
+  --color-cream-rgb: 248 248 248;
   --color-honey: #21c1e9;
   --color-honey-light: #76ddf3;
   --color-honey-dark: #0f72b8;
@@ -331,7 +331,7 @@ a:hover {
   width: 100%;
 }
 
-/* ---------- Prose (blog & product descriptions) ---------- */
+/* ---------- Prose (product descriptions) ---------- */
 .prose {
   color: var(--color-brown-800);
   font-size: var(--step-0);

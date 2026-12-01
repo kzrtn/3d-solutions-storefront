@@ -7,7 +7,6 @@ import heroImage from "./assets/images/home/3d-bed.png";
 import beekeeperImage from "./assets/images/home/beekeeper-frame.jpg";
 import meadowImage from "./assets/images/farm/hive-meadow.jpg";
 import inspectingImage from "./assets/images/farm/inspecting-frame.jpg";
-import hivesImage from "./assets/images/farm/beekeeper-hives.jpg";
 import tendingImage from "./assets/images/farm/tending-the-hives.jpg";
 import galleryImage from "./assets/images/gallery/01.jpg";
 
@@ -63,7 +62,6 @@ export const NAV_LINKS = [
   { label: "Our Company", href: "/our-company/" },
   { label: "Products", href: "/products/" },
   { label: "Reviews", href: "/reviews/" },
-  { label: "Blog", href: "/blog/" },
   { label: "Gallery", href: "/gallery/" },
   { label: "Contact", href: "/contact/" },
 ] as const;
@@ -79,7 +77,7 @@ export const SOCIAL_LINKS = [
  * Search & social-share details for the fixed pages. `title` and `description`
  * are used for the <title>, meta description and the link-preview card that
  * appears when someone shares the page; `image` is the photo on that card.
- * Products and blog posts take theirs from their own frontmatter.
+ * Products take theirs from their own frontmatter.
  */
 export const PAGES = {
   "/": {
@@ -104,12 +102,6 @@ export const PAGES = {
     description:
       "Read what our customers say about our 3D printing services.",
     image: beekeeperImage,
-  },
-  "/blog/": {
-    title: "Blog",
-    description:
-      "Stories from the apiary: beekeeping seasons, honey guides, recipes and tips for helping pollinators.",
-    image: hivesImage,
   },
   "/gallery/": {
     title: "Gallery",
