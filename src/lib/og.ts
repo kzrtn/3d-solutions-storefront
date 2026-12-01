@@ -74,12 +74,12 @@ export async function getOgCards(): Promise<Map<string, OgCard>> {
 // ---------------------------------------------------------------------------
 
 const COLORS = {
-  cream: '#fffaf0',
-  honey: '#e9a321',
-  honeyDark: '#b8740f',
-  brown: '#2b1a0e',
-  muted: '#75604b',
-  border: '#ead9b8',
+  cream: '#fbffff',
+  honey: '#21c1e9',
+  honeyDark: '#0f72b8',
+  brown: '#0e102b',
+  muted: '#4b5d75',
+  border: '#b8d7ea',
 };
 
 const require = createRequire(import.meta.url);
@@ -144,7 +144,7 @@ export async function renderOgCard(card: OgCard, siteHost: string): Promise<Buff
       h(
         'div',
         { fontFamily: 'Figtree', fontWeight: 600, fontSize: 14, letterSpacing: 4, marginTop: 6, color: COLORS.muted },
-        'HONEYBEE APIARY',
+        '3D PRINTING SOLUTIONS',
       ),
     ]),
   ]);

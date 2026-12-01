@@ -181,7 +181,7 @@ const photos = await Promise.all(
     width: 2.5rem;
     height: 2.5rem;
     border-radius: 50%;
-    background: rgb(255 250 240 / 0.9);
+    background: rgb(var(--color-cream-rgb) / 0.9);
     color: var(--color-brown);
     opacity: 0;
     transform: translateY(6px);
@@ -215,7 +215,7 @@ const photos = await Promise.all(
   }
 
   .lightbox::backdrop {
-    background: rgb(20 12 6 / 0.92);
+    background: rgb(var(--color-brown-rgb) / 0.92);
     backdrop-filter: blur(4px);
   }
 
@@ -238,7 +238,7 @@ const photos = await Promise.all(
   .lightbox figcaption {
     text-align: center;
     font-size: 0.95rem;
-    color: rgb(255 250 240 / 0.8);
+    color: rgb(var(--color-cream-rgb) / 0.8);
   }
 
   .lb-btn {
@@ -249,7 +249,7 @@ const photos = await Promise.all(
     height: 3rem;
     border: 0;
     border-radius: 50%;
-    background: rgb(255 250 240 / 0.12);
+    background: rgb(var(--color-cream-rgb) / 0.12);
     color: var(--color-cream);
     cursor: pointer;
     transition: background-color 0.2s;

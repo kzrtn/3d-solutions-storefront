@@ -9,7 +9,7 @@ import Stars from '../components/Stars.astro';
 import Icon from '../components/Icon.astro';
 import { SITE, CONTACT, PAGES } from '../config';
 import { getProducts, getPosts, getReviews, averageRating } from '../lib/utils';
-import heroImage from '../assets/images/home/hero-apiary.jpg';
+import heroImage from '../assets/images/home/3d-bed.png';
 import aboutImage from '../assets/images/home/beekeeper-frame.jpg';
 
 const products = await getProducts();
@@ -57,14 +57,13 @@ const schema = {
       fetchpriority="high"
     />
     <div class="container hero-content">
-      <p class="eyebrow">Family apiary · Est. 1998</p>
-      <h1>Raw honey, <em>straight from our hives</em> to your table.</h1>
+      <h1><em>Quality 3D Prints</em> straight from our lab to you.</h1>
       <p class="lead">
-        Unheated, unfiltered and harvested by hand from bees that roam wild meadows, orchards and woodland.
+        We offer quick turnarounds on high quality custom 3D printing services and products.
       </p>
       <div class="actions">
-        <a href="/products/" class="btn btn-primary">Shop our honey <Icon name="arrow-right" size={18} /></a>
-        <a href="/our-farm/" class="btn btn-light">Meet the bees</a>
+        <a href="/products/" class="btn btn-primary">Shop our products <Icon name="arrow-right" size={18} /></a>
+        <a href="/our-company/" class="btn btn-light">Meet the team</a>
       </div>
       <a href="/reviews/" class="hero-rating">
         <Stars rating={avg} size={16} />
@@ -233,8 +232,8 @@ const schema = {
     inset: 0;
     z-index: -1;
     background:
-      linear-gradient(to top, rgb(43 26 14 / 0.92) 0%, rgb(43 26 14 / 0.55) 45%, rgb(43 26 14 / 0.15) 100%),
-      linear-gradient(to right, rgb(43 26 14 / 0.5), transparent 70%);
+      linear-gradient(to top, rgb(var(--color-brown-rgb) / 0.92) 0%, rgb(var(--color-brown-rgb) / 0.55) 45%, rgb(var(--color-brown-rgb) / 0.15) 100%),
+      linear-gradient(to right, rgb(var(--color-brown-rgb) / 0.5), transparent 70%);
   }
 
   .hero-content {
@@ -263,7 +262,7 @@ const schema = {
   }
 
   .hero .lead {
-    color: rgb(255 250 240 / 0.85);
+    color: rgb(var(--color-cream-rgb) / 0.85);
   }
 
   .actions {
@@ -279,7 +278,7 @@ const schema = {
     gap: 0.75rem;
     width: fit-content;
     margin-top: 0.75rem;
-    color: rgb(255 250 240 / 0.85);
+    color: rgb(var(--color-cream-rgb) / 0.85);
     text-decoration: none;
     font-size: 0.92rem;
   }
@@ -295,7 +294,7 @@ const schema = {
   /* Promises */
   .promises {
     background: var(--color-brown);
-    color: rgb(255 250 240 / 0.75);
+    color: rgb(var(--color-cream-rgb) / 0.75);
     padding-block: 2.5rem;
   }
 

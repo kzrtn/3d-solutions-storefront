@@ -3,7 +3,7 @@
  * every page reads its farm name, contact details and links from here.
  */
 
-import heroImage from "./assets/images/home/hero-apiary.jpg";
+import heroImage from "./assets/images/home/3d-bed.png";
 import beekeeperImage from "./assets/images/home/beekeeper-frame.jpg";
 import meadowImage from "./assets/images/farm/hive-meadow.jpg";
 import inspectingImage from "./assets/images/farm/inspecting-frame.jpg";
@@ -12,15 +12,15 @@ import tendingImage from "./assets/images/farm/tending-the-hives.jpg";
 import galleryImage from "./assets/images/gallery/01.jpg";
 
 export const SITE = {
-  name: "Beehives Honeybee Apiary",
-  shortName: "Beehives",
-  tagline: "Raw honey, straight from our hives",
+  name: "3D Solutions SG Pte Ltd",
+  shortName: "3D Solutions",
+  tagline: "Innovative 3D printing solutions for your business",
   description:
-    "Small-batch raw honey, honeycomb and beeswax goods from a family apiary. Unheated, unfiltered and harvested by hand.",
+    "Custom 3D printing services for prototyping, manufacturing, and design visualization.",
   /** Used for <html lang> and price formatting. */
   locale: "en-US",
   /** ISO 4217 currency code used to format product prices. */
-  currency: "USD",
+  currency: "SGD",
 } as const;
 
 export const CONTACT = {
@@ -60,7 +60,7 @@ export const CONTACT_FORM = {
 
 export const NAV_LINKS = [
   { label: "Home", href: "/" },
-  { label: "Our Farm", href: "/our-farm/" },
+  { label: "Our Company", href: "/our-company/" },
   { label: "Products", href: "/products/" },
   { label: "Reviews", href: "/reviews/" },
   { label: "Blog", href: "/blog/" },
@@ -87,22 +87,22 @@ export const PAGES = {
     description: SITE.description,
     image: heroImage,
   },
-  "/our-farm/": {
-    title: "Our Farm",
+  "/our-company/": {
+    title: "Our Company",
     description:
-      "Meet the family and the bees behind Beehives Honeybee Apiary. Three generations of natural beekeeping.",
+      "Learn about 3D Printing Solutions and our commitment to innovative printing technologies.",
     image: meadowImage,
   },
   "/products/": {
-    title: "Shop Raw Honey",
+    title: "Our Products",
     description:
-      "Shop raw wildflower honey, honeycomb, creamed honey, infused honey, gift sets and beeswax candles, straight from our family apiary.",
+      "Explore our range of custom 3D printing services for prototyping, manufacturing, and design visualization.",
     image: inspectingImage,
   },
   "/reviews/": {
     title: "Customer Reviews",
     description:
-      "Read what our customers say about our raw honey, honeycomb and beeswax goods.",
+      "Read what our customers say about our 3D printing services.",
     image: beekeeperImage,
   },
   "/blog/": {
